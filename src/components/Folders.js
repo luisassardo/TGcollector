@@ -33,7 +33,7 @@ export default function Folders() {
     } catch (err) {
       console.error(err);
     }
-  }, [client]);
+  }, [client, dispatch]);
 
   useEffect(() => {
     if (user.logged && client) {
