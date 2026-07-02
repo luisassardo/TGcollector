@@ -15,7 +15,7 @@
     "@vercel/analytics": "^1.0.1",
     "dayjs": "^1.11.7",
     "idb": "^7.1.1",
-    "json-2-csv": "^4.0.0",
+    "json-2-csv": "^5.5.11",
     "nanoid": "^4.0.0",
     "qrcode.react": "^3.1.0",
     "react": "^18.2.0",
